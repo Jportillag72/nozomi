@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nozomi | Experiencias, viajes y actividades para una nueva etapa</title>
+    <meta
+      name="description"
+      content="Nozomi es una comunidad de experiencias para personas adultas y seniors que quieren seguir viajando, aprendiendo, conociendo gente y disfrutando de una vida activa y con propósito."
+    />
+    <meta name="theme-color" content="#1F3A5F" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#lead-form">Saltar al formulario</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="Nozomi, inicio">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>Nozomi</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menú</span>
+        </button>
+
+        <div class="nav-links" id="primary-menu">
+          <a href="#que-es-nozomi">Qué es Nozomi</a>
+          <a href="#experiencias">Experiencias</a>
+          <a href="#pasaporte-nozomi">Pasaporte Nozomi</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a class="button button--small" href="mailto:elena.albizu@gmail.com?subject=Quiero%20participar%20en%20Nozomi">Quiero participar</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Experiencias con propósito para una nueva etapa vital</p>
+            <h1 id="hero-title">Nozomi: nuevas experiencias para una nueva etapa de la vida</h1>
+            <p class="hero-subtitle">
+              Viajes, talleres, actividades y encuentros para personas que quieren seguir aprendiendo,
+              disfrutando, conociendo gente y viviendo experiencias con propósito.
+            </p>
+            <p class="hero-support">
+              Estamos preparando las primeras experiencias Nozomi y queremos conocer qué tipo de
+              actividades encajan mejor contigo.
+            </p>
+            <div class="hero-actions" aria-label="Acciones principales">
+              <a class="button" href="mailto:elena.albizu@gmail.com?subject=Quiero%20participar%20en%20la%20primera%20experiencia%20Nozomi">Quiero participar en la primera experiencia piloto</a>
+              <a class="button button--secondary" href="mailto:elena.albizu@gmail.com?subject=Quiero%20conocer%20m%C3%A1s%20sobre%20Nozomi">Descubrir qué es Nozomi</a>
+            </div>
+            <p class="microcopy">Sin compromiso. Solo queremos avisarte cuando abramos las primeras actividades.</p>
+          </div>
+
+          <div class="form-card hero-form-card" id="lead-form">
+            <form class="lead-form" data-form-name="hero" novalidate>
+              <div class="form-heading">
+                <p class="form-kicker">Primeras actividades</p>
+                <h2>¿Te gustaría que te avisáramos?</h2>
+                <p>Déjanos tus datos y cuéntanos qué tipo de experiencia te gustaría vivir con Nozomi.</p>
+              </div>
+
+              <div class="form-grid">
+                <label>
+                  <span>Nombre</span>
+                  <input name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required />
+                </label>
+
+                <label>
+                  <span>Email o teléfono</span>
+                  <input name="contacto" type="text" placeholder="Tu email o teléfono" autocomplete="email" required />
+                </label>
+
+                <label>
+                  <span>Ciudad</span>
+                  <input name="ciudad" type="text" placeholder="¿Dónde vives?" autocomplete="address-level2" required />
+                </label>
+
+                <label>
+                  <span>Rango de edad</span>
+                  <select name="rangoEdad" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>60-69 años</option>
+                    <option>70-79 años</option>
+                    <option>80 años o más</option>
+                  </select>
+                </label>
+
+                <label class="full">
+                  <span>¿Qué actividad te apetecería probar primero?</span>
+                  <select name="actividadPreferida" required>
+                    <option value="">Selecciona una actividad</option>
+                    <option>Escapada cultural de un día</option>
+                    <option>Cata gastronómica</option>
+                    <option>Taller de bienestar</option>
+                    <option>Taller creativo</option>
+                    <option>Taller de tecnología, móvil o inteligencia artificial básica</option>
+                    <option>Actividad para conocer gente nueva</option>
+                    <option>Viaje de fin de semana</option>
+                    <option>Otra</option>
+                  </select>
+                </label>
+
+                <label class="checkbox full">
+                  <input name="aceptaInformacion" type="checkbox" required />
+                  <span>Acepto recibir información sobre las primeras experiencias Nozomi.</span>
+                </label>
+              </div>
+
+              <button class="button form-button" type="submit">Enviar y recibir información</button>
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section emotional-intro" aria-labelledby="intro-title">
+        <div class="container two-column">
+          <div>
+            <p class="eyebrow">Una invitación a seguir descubriendo</p>
+            <h2 id="intro-title">Porque cumplir años no significa dejar de descubrir</h2>
+            <p>
+              Hay momentos en la vida en los que apetece abrir una nueva etapa: viajar con calma,
+              conocer personas afines, aprender algo nuevo, disfrutar de la cultura, cuidar el bienestar
+              o recuperar ilusiones que habían quedado pendientes.
+            </p>
+            <p>
+              Nozomi nace para acompañar esa etapa con propuestas pensadas para personas activas,
+              curiosas y con ganas de seguir viviendo experiencias significativas.
+            </p>
+          </div>
+          <aside class="statement-panel" aria-label="Mensaje destacado">
+            <span class="statement-panel__line" aria-hidden="true"></span>
+            <p>Una nueva etapa también puede ser una nueva aventura.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="photo-break photo-break--sand" aria-label="Momentos de comunidad Nozomi">
+        <div class="container">
+          <div class="photo-break__intro">
+            <p class="eyebrow">Comunidad en movimiento</p>
+            <h2>Personas con ganas de compartir planes reales</h2>
+            <p>
+              Nozomi quiere reunir a personas adultas y seniors que disfrutan de conversar, moverse,
+              aprender y celebrar cada plan con naturalidad.
+            </p>
+          </div>
+
+          <div class="community-photo-grid">
+            <figure class="photo-tile">
+              <img
+                class="image-face-safe"
+                src="https://images.pexels.com/photos/35776996/pexels-photo-35776996.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Pareja senior sonriente paseando al aire libre con el rostro completo visible"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="photo-tile">
+              <img
+                src="https://images.pexels.com/photos/5698213/pexels-photo-5698213.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Pareja senior conversando mientras pasea por una calle europea"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="photo-tile">
+              <img
+                src="https://images.pexels.com/photos/8172764/pexels-photo-8172764.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Grupo senior celebrando una actividad de bienestar con un choque de manos"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="que-es-nozomi" aria-labelledby="what-title">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Comunidad, bienestar y aprendizaje</p>
+            <h2 id="what-title">¿Qué es Nozomi?</h2>
+            <p>
+              Nozomi es una comunidad de experiencias para la silver economy. Organizamos actividades,
+              viajes, talleres y encuentros diseñados para fomentar el envejecimiento activo, la
+              socialización, el aprendizaje y el bienestar personal.
+            </p>
+            <p>
+              No se trata solo de hacer planes. Se trata de vivir experiencias con sentido, compartirlas
+              con otras personas y seguir construyendo recuerdos.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img"><path d="M12 3 3 8l9 5 9-5-9-5Zm-7 8.2V16l7 4 7-4v-4.8l-7 3.9-7-3.9Z" /></svg>
+              </div>
+              <h3>Experiencias cuidadas</h3>
+              <p>
+                Actividades seleccionadas con criterio, acompañamiento y atención al detalle para que
+                cada persona pueda disfrutar con comodidad y confianza.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img"><path d="M8.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm7 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2.5 20a6 6 0 0 1 12 0v1h-12v-1Zm11.3-5.4A5.7 5.7 0 0 1 21.5 20v1h-5v-1a7.9 7.9 0 0 0-2.7-5.4Z" /></svg>
+              </div>
+              <h3>Comunidad y compañía</h3>
+              <p>
+                Espacios para conocer personas con intereses similares, compartir conversaciones y crear
+                nuevas conexiones.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img"><path d="M12 21s-7-4.4-9.5-9A5.7 5.7 0 0 1 12 5.4 5.7 5.7 0 0 1 21.5 12C19 16.6 12 21 12 21Zm0-5.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" /></svg>
+              </div>
+              <h3>Propósito y bienestar</h3>
+              <p>
+                Propuestas que combinan disfrute, aprendizaje, salud emocional, curiosidad y crecimiento
+                personal.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experiencias" aria-labelledby="experiences-title">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Propuestas variadas</p>
+            <h2 id="experiences-title">Experiencias para disfrutar, aprender y compartir</h2>
+            <p>Nozomi reunirá propuestas variadas para diferentes intereses, ritmos y momentos vitales.</p>
+          </div>
+
+          <div class="experience-grid">
+            <article class="experience-card">
+              <img
+                src="https://images.pexels.com/photos/16654322/pexels-photo-16654322.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Personas senior disfrutando de una escapada urbana junto al mar"
+                loading="lazy"
+              />
+              <div>
+                <h3>Viajes y escapadas</h3>
+                <p>Salidas de un día, fines de semana y experiencias culturales diseñadas para disfrutar sin prisas.</p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img
+                src="https://images.pexels.com/photos/7658826/pexels-photo-7658826.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Personas seniors probando comida en una comida compartida al aire libre"
+                loading="lazy"
+              />
+              <div>
+                <h3>Cultura y gastronomía</h3>
+                <p>Catas, visitas, rutas, encuentros y actividades con sabor local.</p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img
+                src="https://images.pexels.com/photos/8172934/pexels-photo-8172934.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Grupo de personas adultas y seniors practicando bienestar al aire libre"
+                loading="lazy"
+              />
+              <div>
+                <h3>Bienestar y autocuidado</h3>
+                <p>Talleres y actividades para cuidar cuerpo, mente, descanso, movimiento y equilibrio emocional.</p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img
+                class="image-face-safe"
+                src="https://images.pexels.com/photos/6414617/pexels-photo-6414617.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Mujer senior sonriendo mientras usa una tablet en el jardín"
+                loading="lazy"
+              />
+              <div>
+                <h3>Aprendizaje y tecnología</h3>
+                <p>
+                  Talleres prácticos de móvil, herramientas digitales e inteligencia artificial básica,
+                  explicados con calma y cercanía.
+                </p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img
+                src="https://images.pexels.com/photos/2874998/pexels-photo-2874998.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Cuaderno de recuerdos y experiencias Nozomi"
+                loading="lazy"
+              />
+              <div>
+                <h3>Actividades creativas</h3>
+                <p>
+                  Fotografía, escritura, arte, memoria, artesanía y expresión personal para seguir explorando
+                  nuevas capacidades.
+                </p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img
+                src="https://images.pexels.com/photos/8153996/pexels-photo-8153996.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Personas seniors riendo y divirtiéndose en un encuentro social"
+                loading="lazy"
+              />
+              <div>
+                <h3>Encuentros para socializar</h3>
+                <p>Actividades pensadas para conocer gente nueva en un entorno cuidado, natural y amable.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section passport-section" id="pasaporte-nozomi" aria-labelledby="passport-title">
+        <div class="container passport-grid">
+          <div class="passport-copy">
+            <p class="eyebrow">Un itinerario propio</p>
+            <h2 id="passport-title">Tu Pasaporte Nozomi: un cuaderno para guardar experiencias</h2>
+            <p>
+              Cada persona podrá tener su propio Pasaporte Nozomi: un cuaderno personal para registrar
+              actividades, recuerdos, aprendizajes, retos cumplidos y momentos especiales.
+            </p>
+            <p>
+              Una forma sencilla y bonita de mirar hacia adelante, celebrar cada paso y construir un
+              itinerario propio de experiencias.
+            </p>
+            <p class="highlight-text">
+              Nozomi no es solo una agenda de actividades. Es un camino personal para seguir descubriendo.
+            </p>
+          </div>
+
+          <div class="passport-visual" aria-label="Ideas visuales del Pasaporte Nozomi">
+            <img
+              src="https://images.pexels.com/photos/7235902/pexels-photo-7235902.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Pasaporte, mapa y fotografías de viaje para representar el Pasaporte Nozomi"
+              loading="lazy"
+            />
+            <div class="stamp-cloud" aria-hidden="true">
+              <span>Sellos</span>
+              <span>Recuerdos</span>
+              <span>Lugares</span>
+              <span>Aprendizajes</span>
+              <span>Retos</span>
+              <span>Personas</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light audience-section" aria-labelledby="audience-title">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Para personas activas y curiosas</p>
+            <h2 id="audience-title">Nozomi es para ti si…</h2>
+          </div>
+
+          <div class="check-grid" role="list">
+            <p role="listitem">Quieres seguir disfrutando de planes diferentes.</p>
+            <p role="listitem">Te apetece conocer gente nueva.</p>
+            <p role="listitem">Buscas actividades bien organizadas y con acompañamiento.</p>
+            <p role="listitem">Tienes ganas de viajar, aprender o vivir nuevas experiencias.</p>
+            <p role="listitem">Quieres cuidar tu bienestar físico, emocional y social.</p>
+            <p role="listitem">Estás en una etapa vital en la que quieres aprovechar mejor tu tiempo.</p>
+            <p role="listitem">Prefieres propuestas cuidadas, humanas y con sentido.</p>
+            <p role="listitem">Te gusta la idea de compartir experiencias con personas afines.</p>
+          </div>
+
+          <p class="closing-copy">
+            No hace falta tener experiencia previa ni venir acompañado. Cada actividad estará pensada
+            para que puedas participar con comodidad, seguridad y confianza.
+          </p>
+        </div>
+      </section>
+
+      <section class="photo-story" aria-label="La comunidad Nozomi en imágenes">
+        <div class="container photo-story-grid">
+          <div class="photo-story-copy">
+            <p class="eyebrow">Compartir también forma parte del plan</p>
+            <h2>La experiencia empieza cuando aparece una buena conversación</h2>
+            <p>
+              Las primeras actividades Nozomi se diseñarán para que cada persona pueda participar a su
+              ritmo, sentirse cómoda y encontrar espacios donde conectar con personas afines.
+            </p>
+          </div>
+
+          <div class="photo-collage" aria-label="Personas adultas y seniors disfrutando en comunidad">
+            <img
+              class="photo-collage__main"
+              src="https://images.pexels.com/photos/8153909/pexels-photo-8153909.jpeg?auto=compress&cs=tinysrgb&w=1100"
+              alt="Personas mayores europeas conversando en una cafetería"
+              loading="lazy"
+            />
+            <img
+              class="photo-collage__small"
+              src="https://images.pexels.com/photos/8637987/pexels-photo-8637987.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Grupo de personas seniors felices durante una actividad al aire libre"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="como-funciona" aria-labelledby="how-title">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Sencillo y cercano</p>
+            <h2 id="how-title">¿Cómo funcionará Nozomi?</h2>
+            <p>Estamos preparando las primeras experiencias piloto. El proceso será sencillo.</p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-number">1</span>
+              <h3>Te apuntas a la comunidad</h3>
+              <p>Déjanos tus datos y cuéntanos qué tipo de experiencias te interesan.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">2</span>
+              <h3>Te avisamos de las primeras actividades</h3>
+              <p>Recibirás información sobre las experiencias piloto que organicemos en tu zona.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">3</span>
+              <h3>Eliges cómo participar</h3>
+              <p>
+                Podrás apuntarte a actividades concretas, talleres, escapadas o programas especiales
+                según tus intereses.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pilot-section" aria-labelledby="pilot-title">
+        <div class="container pilot-card">
+          <div>
+            <p class="eyebrow eyebrow--light">Primera experiencia piloto</p>
+            <h2 id="pilot-title">Estamos preparando la primera experiencia Nozomi</h2>
+            <p>
+              Antes de lanzar el programa completo, queremos organizar una primera actividad piloto con
+              personas interesadas en vivir y construir Nozomi desde el principio.
+            </p>
+            <p>
+              Tu opinión nos ayudará a decidir qué tipo de experiencia lanzar primero: una escapada
+              cultural, una cata gastronómica, un taller de bienestar, una actividad para conocer gente,
+              un taller de tecnología o una propuesta creativa.
+            </p>
+          </div>
+          <div class="pilot-action">
+            <a class="button button--light" href="mailto:elena.albizu@gmail.com?subject=Quiero%20que%20me%20avis%C3%A9is%20sobre%20Nozomi">Quiero que me aviséis</a>
+            <p>La inscripción en esta fase no implica ningún compromiso de pago.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section differentiation-section" aria-labelledby="diff-title">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Por qué es diferente</p>
+            <h2 id="diff-title">Una propuesta diferente para una generación que quiere seguir viviendo</h2>
+          </div>
+
+          <div class="diff-grid">
+            <article class="diff-card">
+              <h3>No es solo ocio</h3>
+              <p>Cada experiencia busca aportar disfrute, relación, aprendizaje, bienestar o propósito.</p>
+            </article>
+            <article class="diff-card">
+              <h3>No es turismo convencional</h3>
+              <p>Los viajes y escapadas estarán diseñados con ritmos, intereses y necesidades reales.</p>
+            </article>
+            <article class="diff-card">
+              <h3>No es una actividad aislada</h3>
+              <p>Nozomi quiere construir comunidad, continuidad y un itinerario personal de experiencias.</p>
+            </article>
+            <article class="diff-card">
+              <h3>No es una propuesta “para mayores” en sentido negativo</h3>
+              <p>
+                Es una propuesta para personas con tiempo, criterio, curiosidad y ganas de vivir nuevas
+                experiencias.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quotes-section" aria-labelledby="quotes-title">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Manifiesto Nozomi</p>
+            <h2 id="quotes-title">Una nueva etapa también puede ser una nueva aventura</h2>
+          </div>
+
+          <div class="quote-grid" role="list">
+            <p role="listitem">Quiero seguir aprendiendo.</p>
+            <p role="listitem">Quiero hacer planes diferentes.</p>
+            <p role="listitem">Quiero conocer personas con mis mismos intereses.</p>
+            <p role="listitem">Quiero viajar, disfrutar y sentirme activo.</p>
+            <p role="listitem">Quiero vivir experiencias que me hagan ilusión.</p>
+            <p role="listitem">Quiero seguir construyendo recuerdos.</p>
+          </div>
+
+          <p class="closing-copy">
+            Nozomi nace para todas las personas que sienten que todavía quedan muchos lugares,
+            conversaciones y momentos por descubrir.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--light faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-grid">
+          <div>
+            <p class="eyebrow">Dudas frecuentes</p>
+            <h2 id="faq-title">Preguntas frecuentes</h2>
+          </div>
+
+          <div class="faq-list">
+            <details>
+              <summary>¿Tengo que ir acompañado/a?</summary>
+              <p>
+                No. Puedes venir solo/a, con pareja, amistades o familiares. Muchas actividades estarán
+                pensadas también para conocer gente nueva.
+              </p>
+            </details>
+            <details>
+              <summary>¿Las actividades serán solo para personas jubiladas?</summary>
+              <p>
+                No necesariamente. Nozomi está pensado para personas adultas y seniors que quieren vivir
+                esta etapa con actividad, ilusión y propósito.
+              </p>
+            </details>
+            <details>
+              <summary>¿Dónde se realizarán las primeras actividades?</summary>
+              <p>
+                Estamos definiendo las primeras zonas en función del interés recibido. Por eso es
+                importante que nos indiques tu ciudad.
+              </p>
+            </details>
+            <details>
+              <summary>¿Tengo que pagar ahora?</summary>
+              <p>
+                No. En esta fase solo estamos recogiendo personas interesadas para avisarles de las
+                primeras experiencias piloto.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué tipo de actividades habrá?</summary>
+              <p>
+                Viajes, escapadas, talleres, catas, actividades culturales, bienestar, tecnología,
+                creatividad y encuentros sociales.
+              </p>
+            </details>
+            <details>
+              <summary>¿Puedo participar aunque no conozca a nadie?</summary>
+              <p>
+                Sí. De hecho, una parte importante de Nozomi será crear espacios seguros y agradables
+                para conocer personas con intereses similares.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué es el Pasaporte Nozomi?</summary>
+              <p>
+                Es un cuaderno personal para registrar experiencias, recuerdos, aprendizajes y retos
+                cumplidos. Una forma de dar continuidad y significado a cada actividad.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section final-cta" aria-labelledby="final-title">
+        <div class="container final-grid">
+          <div class="final-copy">
+            <p class="eyebrow">Forma parte desde el principio</p>
+            <h2 id="final-title">¿Te gustaría formar parte de las primeras experiencias Nozomi?</h2>
+            <p>Déjanos tus datos y te avisaremos cuando abramos las primeras actividades piloto.</p>
+            <p class="trust-message">Sin compromiso. Solo te avisaremos cuando tengamos preparadas las primeras experiencias.</p>
+          </div>
+
+          <div class="form-card" id="final-form">
+            <form class="lead-form" data-form-name="final" novalidate>
+              <div class="form-heading">
+                <p class="form-kicker">Comunidad Nozomi</p>
+                <h2>Quiero recibir información</h2>
+              </div>
+
+              <div class="form-grid">
+                <label>
+                  <span>Nombre</span>
+                  <input name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required />
+                </label>
+
+                <label>
+                  <span>Email o teléfono</span>
+                  <input name="contacto" type="text" placeholder="Tu email o teléfono" autocomplete="email" required />
+                </label>
+
+                <label>
+                  <span>Ciudad</span>
+                  <input name="ciudad" type="text" placeholder="¿Dónde vives?" autocomplete="address-level2" required />
+                </label>
+
+                <label>
+                  <span>Rango de edad</span>
+                  <select name="rangoEdad" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>60-69 años</option>
+                    <option>70-79 años</option>
+                    <option>80 años o más</option>
+                  </select>
+                </label>
+
+                <label class="full">
+                  <span>Actividad que más te gustaría probar primero</span>
+                  <select name="actividadPreferida" required>
+                    <option value="">Selecciona una actividad</option>
+                    <option>Escapada cultural de un día</option>
+                    <option>Cata gastronómica</option>
+                    <option>Taller de bienestar</option>
+                    <option>Taller creativo</option>
+                    <option>Taller de tecnología, móvil o inteligencia artificial básica</option>
+                    <option>Actividad para conocer gente nueva</option>
+                    <option>Viaje de fin de semana</option>
+                    <option>Otra</option>
+                  </select>
+                </label>
+
+                <label>
+                  <span>¿Has pagado por experiencias similares en los últimos 6 meses?</span>
+                  <select name="haPagadoUltimos6Meses">
+                    <option value="">Selecciona una opción</option>
+                    <option>Sí</option>
+                    <option>No</option>
+                    <option>Prefiero no decirlo</option>
+                  </select>
+                </label>
+
+                <label>
+                  <span>¿Dónde sueles descubrir planes?</span>
+                  <input name="dondeAcude" type="text" placeholder="Asociaciones, internet, amistades..." />
+                </label>
+
+                <label class="full">
+                  <span>¿Qué barreras te frenan más a la hora de apuntarte?</span>
+                  <textarea name="barreras" rows="3" placeholder="Precio, horarios, transporte, no conocer a nadie..."></textarea>
+                </label>
+
+                <label class="checkbox full">
+                  <input name="aceptaInformacion" type="checkbox" required />
+                  <span>Acepto recibir información sobre las primeras experiencias Nozomi.</span>
+                </label>
+              </div>
+
+              <button class="button form-button" type="submit">Quiero recibir información</button>
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <dialog class="legal-dialog" id="politica-privacidad" aria-labelledby="privacy-title">
+        <div class="legal-dialog__panel">
+          <button class="modal-close" type="button" data-close-dialog aria-label="Cerrar política de privacidad">×</button>
+          <div class="legal-content">
+          <p class="eyebrow">Información legal</p>
+          <h2 id="privacy-title">Política de privacidad</h2>
+          <p class="legal-updated">Última actualización: 21 de mayo de 2026.</p>
+
+          <article>
+            <h3>1. Responsable del tratamiento</h3>
+            <p>
+              El responsable del tratamiento de los datos recogidos a través de esta landing es Nozomi.
+              Antes de publicar la web de forma definitiva deberán completarse, si procede, los datos
+              identificativos del titular, domicilio social, NIF/CIF y demás información exigible.
+            </p>
+            <p>
+              Canales de contacto: <a href="mailto:hola@minozoni.com">hola@minozoni.com</a>,
+              <a href="tel:+34609483142">(609) 48 31-42</a> y
+              <a href="mailto:elena.albizu@gmail.com">elena.albizu@gmail.com</a>.
+            </p>
+          </article>
+
+          <article>
+            <h3>2. Datos que se recogen</h3>
+            <p>
+              Podemos recoger los datos que la persona interesada facilite voluntariamente en los
+              formularios o correos de contacto: nombre, email o teléfono, ciudad, rango de edad,
+              actividad preferida y, en su caso, respuestas sobre intereses, canales habituales o barreras
+              para participar.
+            </p>
+          </article>
+
+          <article>
+            <h3>3. Finalidad del tratamiento</h3>
+            <p>
+              Los datos se tratarán para gestionar solicitudes de información, validar el interés en las
+              primeras experiencias piloto de Nozomi, contactar con personas interesadas y comunicar
+              novedades relacionadas con actividades, viajes, talleres o encuentros Nozomi.
+            </p>
+          </article>
+
+          <article>
+            <h3>4. Legitimación</h3>
+            <p>
+              La base legal para el tratamiento es el consentimiento de la persona interesada, expresado al
+              marcar la casilla de aceptación o al enviar voluntariamente un correo solicitando información.
+              La persona puede retirar su consentimiento en cualquier momento.
+            </p>
+          </article>
+
+          <article>
+            <h3>5. Conservación</h3>
+            <p>
+              Los datos se conservarán mientras exista interés en recibir información sobre Nozomi, hasta
+              que la persona solicite su supresión o durante el tiempo necesario para atender posibles
+              obligaciones legales.
+            </p>
+          </article>
+
+          <article>
+            <h3>6. Destinatarios y herramientas externas</h3>
+            <p>
+              En esta primera versión no se conecta el formulario con una base de datos. Al enviar el
+              formulario, se prepara un correo dirigido a Elena Albizu. En el futuro, Nozomi podrá utilizar
+              herramientas como Google Sheets, HubSpot, Mailchimp, Formspree u otras similares para
+              gestionar solicitudes, siempre adoptando las garantías correspondientes.
+            </p>
+            <p>
+              No se venderán datos personales ni se comunicarán a terceros salvo obligación legal o cuando
+              sea necesario para prestar el servicio solicitado.
+            </p>
+          </article>
+
+          <article>
+            <h3>7. Derechos de las personas interesadas</h3>
+            <p>
+              Cualquier persona puede solicitar el acceso, rectificación, supresión, oposición, limitación
+              del tratamiento y portabilidad de sus datos escribiendo a
+              <a href="mailto:hola@minozoni.com">hola@minozoni.com</a>. También puede retirar su
+              consentimiento en cualquier momento.
+            </p>
+            <p>
+              Si considera que el tratamiento no se ajusta a la normativa, puede presentar una reclamación
+              ante la Agencia Española de Protección de Datos.
+            </p>
+          </article>
+
+          <article>
+            <h3>8. Seguridad</h3>
+            <p>
+              Nozomi aplicará medidas razonables para proteger los datos personales frente a pérdida,
+              acceso no autorizado, uso indebido o divulgación no permitida, teniendo en cuenta el estado de
+              la tecnología, la naturaleza de los datos y los riesgos del tratamiento.
+            </p>
+          </article>
+
+          <article>
+            <h3>9. Menores de edad</h3>
+            <p>
+              Nozomi se dirige a personas adultas. No se solicita de forma consciente información de
+              menores de edad. Si se detectara la recepción de datos de una persona menor sin autorización
+              válida, se procederá a su eliminación.
+            </p>
+          </article>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog class="legal-dialog" id="aviso-legal" aria-labelledby="legal-title">
+        <div class="legal-dialog__panel">
+          <button class="modal-close" type="button" data-close-dialog aria-label="Cerrar aviso legal">×</button>
+          <div class="legal-content">
+          <p class="eyebrow">Información legal</p>
+          <h2 id="legal-title">Aviso legal</h2>
+          <p class="legal-updated">Última actualización: 21 de mayo de 2026.</p>
+
+          <article>
+            <h3>1. Titularidad del sitio web</h3>
+            <p>
+              Este sitio web pertenece al proyecto Nozomi, una iniciativa orientada a validar y comunicar
+              experiencias, viajes, talleres y actividades para personas adultas y seniors.
+            </p>
+            <p>
+              Datos de contacto: <a href="mailto:hola@minozoni.com">hola@minozoni.com</a>,
+              <a href="tel:+34609483142">(609) 48 31-42</a>. Para solicitudes de participación:
+              <a href="mailto:elena.albizu@gmail.com">elena.albizu@gmail.com</a>.
+            </p>
+            <p>
+              Antes de publicar la web de forma definitiva, deberán completarse los datos identificativos
+              del titular, domicilio, NIF/CIF, inscripción registral si aplica y cualquier otro dato exigido
+              por la normativa vigente.
+            </p>
+          </article>
+
+          <article>
+            <h3>2. Objeto de la web</h3>
+            <p>
+              La finalidad de esta landing es presentar Nozomi, explicar su propuesta de valor y recoger
+              interés de personas que desean recibir información sobre primeras experiencias piloto. La
+              inscripción en esta fase no implica compromiso de pago ni reserva automática de plaza.
+            </p>
+          </article>
+
+          <article>
+            <h3>3. Condiciones de uso</h3>
+            <p>
+              La persona usuaria se compromete a utilizar este sitio web de forma lícita, respetuosa y
+              conforme a la buena fe. No está permitido usar la web para fines ilícitos, dañar su
+              funcionamiento, introducir código malicioso o realizar acciones que puedan perjudicar a
+              Nozomi o a terceros.
+            </p>
+          </article>
+
+          <article>
+            <h3>4. Propiedad intelectual e industrial</h3>
+            <p>
+              Los textos, diseño, estructura, marca Nozomi y elementos visuales propios de esta página son
+              titularidad de Nozomi o se utilizan con autorización o licencia suficiente. Las imágenes
+              provisionales proceden de bancos de imágenes externos y deberán revisarse antes de una
+              publicación comercial definitiva.
+            </p>
+          </article>
+
+          <article>
+            <h3>5. Responsabilidad</h3>
+            <p>
+              Nozomi procura que la información publicada sea clara, actualizada y correcta, pero no
+              garantiza la ausencia de errores ni la disponibilidad continua del sitio. Nozomi podrá
+              modificar, actualizar o retirar contenidos cuando lo considere necesario.
+            </p>
+          </article>
+
+          <article>
+            <h3>6. Enlaces externos</h3>
+            <p>
+              Esta web puede incluir enlaces a páginas de terceros, como proveedores de imágenes o
+              servicios de correo. Nozomi no se responsabiliza del contenido, funcionamiento o políticas de
+              privacidad de sitios externos.
+            </p>
+          </article>
+
+          <article>
+            <h3>7. Legislación aplicable</h3>
+            <p>
+              Este aviso legal se interpreta conforme a la normativa española y europea que resulte
+              aplicable, incluyendo la normativa de protección de datos y servicios de la sociedad de la
+              información.
+            </p>
+          </article>
+          </div>
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand--footer" href="#inicio" aria-label="Nozomi, volver al inicio">
+            <span class="brand-mark" aria-hidden="true">N</span>
+            <span>Nozomi</span>
+          </a>
+          <p>Experiencias, viajes y actividades para seguir disfrutando de la vida.</p>
+        </div>
+
+        <div>
+          <h2>Enlaces</h2>
+          <a href="#que-es-nozomi">Qué es Nozomi</a>
+          <a href="#experiencias">Experiencias</a>
+          <a href="#pasaporte-nozomi">Pasaporte Nozomi</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#politica-privacidad" data-open-dialog="politica-privacidad">Política de privacidad</a>
+          <a href="#aviso-legal" data-open-dialog="aviso-legal">Aviso legal</a>
+        </div>
+
+        <div id="contacto">
+          <h2>Contacto</h2>
+          <a href="mailto:hola@minozoni.com">hola@minozoni.com</a>
+          <a href="tel:+34609483142">(609) 48 31-42</a>
+          <p class="legal-copy">© Nozomi. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
